@@ -1,0 +1,3 @@
+Hasil dari program ditampilkan dalam dua jendela, yakni jendela untuk tampilan asli kamera dan jendela untuk mode Night Vision.
+Program ini mampu mengenali lima jenis objek, yaitu buildings, forest, sea, mountain, dan street.
+Prediksi klasifikasi objek ditampilkan dalam bentuk teks pada layar yang ditampilkan secara realtime
